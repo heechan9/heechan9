@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/heechan-industrial-ai-profile-banner-v6.jpg" alt="Heechan Choi’s portfolio in semiconductor manufacturing and maritime AI" width="100%" />
-
 # Heechan Choi
 
 **Semiconductor metrology · Manufacturing data analysis · Smart manufacturing**
@@ -14,6 +12,8 @@ I was the first author of two maritime AI papers in the ACK 2026 proceedings.
 In a time-ordered test on UCI SECOM, [FabGuard AI](https://github.com/heechan9/fabguard-ai)’s top 40 included **5 of 24 known failures**. A random sample of 40 would contain **2.45 failures on average**. This result is **preliminary** because the evaluation data was [reviewed during development](https://github.com/heechan9/fabguard-ai/blob/main/docs/TEST_EXPOSURE.md).
 
 **[Try the English demo](https://fabguard-ai.vercel.app/?lang=en#summary)** · [Results and limitations](https://github.com/heechan9/fabguard-ai/blob/main/results/v1/RESULTS_SUMMARY.md) · [AI use and contributions (Korean)](https://github.com/heechan9/fabguard-ai/blob/main/docs/governance/AI_USAGE.md)
+
+<img src="./assets/heechan-industrial-ai-profile-banner-v6.jpg" alt="Heechan Choi’s portfolio in semiconductor manufacturing and maritime AI" width="480" />
 
 </div>
 
