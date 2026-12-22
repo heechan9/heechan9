@@ -13,7 +13,7 @@ In a time-ordered test on UCI SECOM, [FabGuard AI](https://github.com/heechan9/f
 
 **[Try the English demo](https://fabguard-ai.vercel.app/?lang=en#summary)** · [Results and limitations](https://github.com/heechan9/fabguard-ai/blob/main/results/v1/RESULTS_SUMMARY.md) · [AI use and contributions (Korean)](https://github.com/heechan9/fabguard-ai/blob/main/docs/governance/AI_USAGE.md)
 
-<img src="./assets/heechan-industrial-ai-profile-banner-v6.jpg" alt="Heechan Choi’s portfolio in semiconductor manufacturing and maritime AI" width="480" />
+<img src="./assets/heechan-industrial-ai-profile-banner-v6.jpg" alt="Heechan Choi’s portfolio in semiconductor manufacturing and maritime AI" width="640" />
 
 </div>
 
@@ -23,11 +23,49 @@ In a time-ordered test on UCI SECOM, [FabGuard AI](https://github.com/heechan9/f
 | [Bunkering AI](https://github.com/heechan9/bunkering-ai/blob/main/README.en.md) | I led the team and used a safety stock rule to benchmark ship refueling policies across 100 simulated voyages. |
 | [PaulGuard](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md) | I ran tests on Windows to see how image filters affected two classifiers across 781 ship images. |
 
+## 사용 언어와 기술 | Languages and tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Data analysis & machine learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A5?style=flat-square)
+
+**Web & visualization**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Testing & collaboration**
+
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+These tools appear in my research and team projects. The project notes below describe my role and the evidence behind each result.
+
 ## 대표 프로젝트 | Featured projects
 
 ### 01 · [FabGuard AI](https://github.com/heechan9/fabguard-ai) — 반도체 검사 우선순위
 
 <a href="https://github.com/heechan9/fabguard-ai"><img src="./assets/projects/fabguard.svg" alt="FabGuard AI 프로젝트 미리보기" width="100%" /></a>
+
+**Data analysis** · Python · NumPy · pandas · scikit-learn · Matplotlib<br>
+**Web demo** · JavaScript · HTML · CSS · Vercel
 
 검사할 수 있는 물량이 정해졌을 때 어떤 생산 기록부터 살펴볼지 연구했습니다. 공개 제조 데이터 UCI SECOM 1,567건을 시간순으로 나눠 앞선 기록으로 학습하고, 이후 392건으로 평가했습니다.
 
@@ -39,11 +77,22 @@ In a time-ordered test on UCI SECOM, [FabGuard AI](https://github.com/heechan9/f
 
 ### 02 · [Bunkering AI](https://github.com/heechan9/bunkering-ai) — 선박 급유 정책 비교
 
+<a href="https://github.com/heechan9/bunkering-ai"><img src="./assets/projects/bunkering.svg" alt="Bunkering AI 프로젝트 미리보기" width="100%" /></a>
+
+**Simulation** · Python · Gymnasium · PyTorch · Double DQN<br>
+**Ocean Lab** · TypeScript · React<br>
+**U01 checks** · C++17 · CMake
+
 팀장으로 안전재고 기준을 정하고 합성 항해 100회에서 급유 정책을 비교했습니다. Double DQN은 평균 보상이 가장 높았지만 항해당 급유가 **5.31회**로 안전재고 규칙의 **1.00회**보다 잦았고, 모의 비용지수도 더 높았습니다. 보상값만으로 비용 절감을 판단하기 어려웠습니다.
 
 [기여 기록](https://github.com/heechan9/bunkering-ai/blob/main/CONTRIBUTIONS.md) · [평가 결과](https://github.com/heechan9/bunkering-ai/blob/main/docs/technical/official_evaluation.md) · [보상과 비용이 다른 방향을 가리켰을 때](docs/PROJECT_NOTES.md#bunkering-ai)
 
 ### 03 · [PaulGuard](https://github.com/th0oel/26_AdversarialAIsecurity) — 선박 영상 분류 신뢰성
+
+<a href="https://github.com/th0oel/26_AdversarialAIsecurity"><img src="./assets/projects/adversarial.svg" alt="PaulGuard 선박 영상 분류 프로젝트 미리보기" width="100%" /></a>
+
+**Image classification** · Python · TensorFlow · Keras · NumPy · MobileNetV2<br>
+**MARIS** · TypeScript · React
 
 Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를 비교했습니다. MobileNetV2의 정확도는 원본에서 **78.5%**, FGSM 교란(ε = 0.01)을 가한 이미지에서 **12.4%**였습니다. 영상 검사 모델을 평가할 때 입력 변화에 따른 성능도 따로 확인해야 하는 이유입니다.
 
@@ -52,11 +101,7 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 <details>
 <summary><b>추가 실험 자료와 연구 계획</b></summary>
 
-<a href="https://github.com/heechan9/bunkering-ai"><img src="./assets/projects/bunkering.svg" alt="Bunkering AI 프로젝트 미리보기" width="100%" /></a>
-
 [급유 정책의 연료수지와 보상 검토](https://github.com/heechan9/bunkering-ai/blob/main/docs/technical/reward_diagnostics_results_4seed.md)
-
-<a href="https://github.com/th0oel/26_AdversarialAIsecurity"><img src="./assets/projects/adversarial.svg" alt="PaulGuard 선박 영상 분류 프로젝트 미리보기" width="100%" /></a>
 
 [PaulGuard 팀 공식 저장소](https://github.com/th0oel/26_AdversarialAIsecurity) · [내 포크의 영문 설명](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md)
 
@@ -66,8 +111,22 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 
 ## 데이터 검증과 탐색 연구 | Other work
 
-- [TriGuard AI](https://github.com/heechan9/triguard-ai) · 5개 기관의 공공데이터 12종을 통합하는 팀 프로젝트를 이끌었습니다. 배포 전 원본 교체, 행 누락과 중복, 전국 합계 불일치를 점검했습니다. [검증 기록](https://github.com/heechan9/triguard-ai/blob/main/docs/LECTURE_APPLICATION.md)
-- [MelSpace](https://github.com/heechan9/Melspace) · NASA 공개 텔레메트리 A-1 채널의 학습 데이터를 예비 분석했습니다. 자체 탐지기 구현과 테스트 데이터 평가는 후속 과제입니다.
+### 04 · [TriGuard AI](https://github.com/heechan9/triguard-ai) — 공공데이터 통합과 품질 점검
+
+<a href="https://github.com/heechan9/triguard-ai"><img src="./assets/projects/triguard.svg" alt="TriGuard AI 프로젝트 미리보기" width="100%" /></a>
+
+**Data integration** · Python · pandas · NumPy<br>
+**Dashboard** · Streamlit · JavaScript · HTML · CSS
+
+5개 기관의 공공데이터 12종을 통합하는 팀 프로젝트를 이끌었습니다. 배포 전 원본 교체, 행 누락과 중복, 전국 합계 불일치를 점검했습니다. [검증 기록](https://github.com/heechan9/triguard-ai/blob/main/docs/LECTURE_APPLICATION.md)
+
+### 05 · [MelSpace](https://github.com/heechan9/Melspace) — 우주선 텔레메트리 예비 분석
+
+<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — NASA 공개 우주선 텔레메트리 이상 구간 탐지 연구. 궤도·그래프는 개념도이며 실제 실험 결과가 아님" width="100%" /></a>
+
+**Pilot analysis** · Python · NumPy · Control charts (SPC)
+
+NASA 공개 텔레메트리 A-1 채널의 학습 데이터를 예비 분석했습니다. 자체 탐지기 구현과 테스트 데이터 평가는 후속 과제입니다.
 
 <details>
 <summary>데이터 검증 방법과 예비 분석의 한계</summary>
@@ -108,8 +167,6 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 | 스마트제조 | 스마트공장 실무과정 (개론·생산관리·SSD 제품 생산·MES) | 중소벤처기업부 · 중소벤처기업진흥공단 | 2023.05~08 | |
 
 </details>
-
-**Tools** · Python, pandas, scikit-learn, TensorFlow, PyTorch, Gymnasium, pytest, Git, Vercel, Streamlit
 
 ## 기술 협업 | Technical collaboration
 
