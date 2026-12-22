@@ -10,6 +10,7 @@
 
 [![프로젝트 5개](https://img.shields.io/badge/PROJECTS-5-39D6C4?style=for-the-badge&labelColor=0B1117)](#대표-프로젝트)
 [![FabGuard AI 실행 데모](https://img.shields.io/badge/LIVE-FABGUARD_AI-E4A83D?style=for-the-badge&labelColor=0B1117&logo=vercel&logoColor=white)](https://fabguard-ai.vercel.app/#summary)
+[![연구 포트폴리오](https://img.shields.io/badge/RESEARCH-PORTFOLIO-7DC9FA?style=for-the-badge&labelColor=0B1117)](https://heechan-choi-research.hc24734503.chatgpt.site/)
 [![기술 협업](https://img.shields.io/badge/OPEN_TO-TECHNICAL_COLLABORATION-5A91B8?style=for-the-badge&labelColor=0B1117)](#기술-협업)
 
 한국공학대학교에서 임베디드시스템공학을 전공하고 스마트팩토리를 부전공했습니다.<br>
@@ -23,11 +24,12 @@ UCI SECOM 데이터를 시간순으로 평가한 결과, [FabGuard AI](https://g
 
 </div>
 
-| 프로젝트 소개(영문) | 내가 맡은 일 |
+| 프로젝트 소개 | 내가 맡은 일 |
 |---|---|
 | [FabGuard AI](https://github.com/heechan9/fabguard-ai/blob/main/docs/MELBOURNE_COLLABORATION.md) | 검사 우선순위를 연구 주제로 정하고, 동일한 점검 물량에서 모델의 순위와 무작위 선택 결과를 비교했습니다. |
 | [Bunkering AI](https://github.com/heechan9/bunkering-ai/blob/main/README.en.md) | 팀장으로 안전재고 규칙을 정하고 모의 항해 100회에서 급유 정책을 비교했습니다. |
 | [PaulGuard](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md) | Windows에서 선박 이미지 781장으로 두 모델을 평가하고 영상 필터의 영향을 비교했습니다. |
+| [MelSpace](https://github.com/heechan9/Melspace) | NASA 텔레메트리에 관리도를 적용할 수 있는지 살펴보고 합성 데이터로 평가 방식을 검산했습니다. |
 
 ## 사용 언어와 기술
 
@@ -104,6 +106,16 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 
 [기여 기록](https://github.com/th0oel/26_AdversarialAIsecurity/blob/main/CONTRIBUTIONS.md) · [팀 실험 결과](https://github.com/th0oel/26_AdversarialAIsecurity/blob/main/docs/CURRENT_RESEARCH_STATUS.md) · [내 포크](https://github.com/heechan9/AdversarialAI_Security) · [로컬 재현과 외부 검증을 구분하기](docs/PROJECT_NOTES.md#adversarial-ai-security)
 
+### 04 · [MelSpace](https://github.com/heechan9/Melspace) — 우주선 텔레메트리 예비 분석
+
+<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — NASA 공개 우주선 텔레메트리 이상 구간 탐지 연구. 궤도·그래프는 개념도이며 실제 실험 결과가 아님" width="100%" /></a>
+
+**예비 분석** · Python · NumPy · 관리도를 이용한 통계적 공정 관리(SPC)
+
+NASA 공개 우주선 텔레메트리 A-1 채널의 학습 데이터 2,880건을 예비 분석했습니다. 기준 구간 1,440건에서 첫 번째 열의 값이 모두 같아 관리한계를 설정할 수 없었고, 이 채널의 경보율도 산출할 수 없었습니다.
+
+합성 데이터로 점검 대상으로 표시된 시점 수와 포착한 사건 수를 검산했습니다. 자체 탐지기 구현과 실제 테스트 데이터 평가는 후속 과제입니다. [예비 분석 방법과 결과](https://github.com/heechan9/Melspace/blob/main/research/pilot/README.md)
+
 <details>
 <summary><b>추가 실험 자료와 연구 계획</b></summary>
 
@@ -117,7 +129,7 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 
 ## 데이터 검증과 탐색 연구
 
-### 04 · [TriGuard AI](https://github.com/heechan9/triguard-ai) — 공공데이터 통합과 품질 점검
+### 05 · [TriGuard AI](https://github.com/heechan9/triguard-ai) — 공공데이터 통합과 품질 점검
 
 <a href="https://github.com/heechan9/triguard-ai"><img src="./assets/projects/triguard.svg" alt="TriGuard AI 프로젝트 미리보기" width="100%" /></a>
 
@@ -126,18 +138,8 @@ Windows에서 선박 이미지 781장으로 두 모델을 평가하고 필터를
 
 5개 기관의 공공데이터 12종을 통합하는 팀 프로젝트를 이끌었습니다. 배포 전 원본 교체, 행 누락과 중복, 전국 합계 불일치를 점검했습니다. [검증 기록](https://github.com/heechan9/triguard-ai/blob/main/docs/LECTURE_APPLICATION.md)
 
-### 05 · [MelSpace](https://github.com/heechan9/Melspace) — 우주선 텔레메트리 예비 분석
-
-<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — NASA 공개 우주선 텔레메트리 이상 구간 탐지 연구. 궤도·그래프는 개념도이며 실제 실험 결과가 아님" width="100%" /></a>
-
-**예비 분석** · Python · NumPy · 관리도를 이용한 통계적 공정 관리(SPC)
-
-NASA 공개 텔레메트리 A-1 채널의 학습 데이터를 예비 분석했습니다. 자체 탐지기 구현과 테스트 데이터 평가는 후속 과제입니다.
-
 <details>
-<summary>데이터 검증 방법과 예비 분석의 한계</summary>
-
-**MelSpace** · 학습 데이터 첫 열의 기준 구간에서 값이 일정해 기존 관리도로 경보율을 계산할 수 없었습니다. 점검량과 포착 건수는 합성 예제로 검산했습니다. [첫 예비 분석](https://github.com/heechan9/Melspace/blob/main/research/pilot/README.md)
+<summary>데이터 검증 방법과 한계</summary>
 
 **TriGuard AI** · 서비스 방향과 검증 요구사항을 정하고 결과를 검토했습니다. 위험점수와 실제 사후 지표 간의 관계는 아직 검증하지 않았습니다. [기여 기록](https://github.com/heechan9/triguard-ai/blob/main/CONTRIBUTIONS.md) · [표시 수치를 원자료와 다시 대조하기](docs/PROJECT_NOTES.md#triguard-ai)
 

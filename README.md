@@ -10,6 +10,7 @@
 
 [![5 projects](https://img.shields.io/badge/PROJECTS-5-39D6C4?style=for-the-badge&labelColor=0B1117)](#featured-projects)
 [![FabGuard AI live demo](https://img.shields.io/badge/LIVE-FABGUARD_AI-E4A83D?style=for-the-badge&labelColor=0B1117&logo=vercel&logoColor=white)](https://fabguard-ai.vercel.app/?lang=en#summary)
+[![Research portfolio](https://img.shields.io/badge/RESEARCH-PORTFOLIO-7DC9FA?style=for-the-badge&labelColor=0B1117)](https://heechan-choi-research.hc24734503.chatgpt.site/en/)
 [![Technical collaboration](https://img.shields.io/badge/OPEN_TO-TECHNICAL_COLLABORATION-5A91B8?style=for-the-badge&labelColor=0B1117)](#technical-collaboration)
 
 I studied embedded systems at Tech University of Korea and minored in smart manufacturing.<br>
@@ -28,6 +29,7 @@ In a time-ordered evaluation on UCI SECOM, the top 40 records ranked by [FabGuar
 | [FabGuard AI](https://github.com/heechan9/fabguard-ai/blob/main/docs/MELBOURNE_COLLABORATION.md) | I defined the inspection problem and compared model rankings with random selection at the same inspection capacity. |
 | [Bunkering AI](https://github.com/heechan9/bunkering-ai/blob/main/README.en.md) | I led the team and defined a safety stock rule to benchmark refueling policies across 100 simulated voyages. |
 | [PaulGuard](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md) | I tested two classifiers on 781 ship images and compared the effects of image filters on Windows. |
+| [MelSpace](https://github.com/heechan9/Melspace) | I examined whether a control chart could flag changes in NASA telemetry and checked the evaluation logic on synthetic data. |
 
 ## Languages and tools
 
@@ -104,6 +106,16 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 
 [Team contributions](https://github.com/th0oel/26_AdversarialAIsecurity/blob/main/CONTRIBUTIONS.md) · [Team results (Korean)](https://github.com/th0oel/26_AdversarialAIsecurity/blob/main/docs/CURRENT_RESEARCH_STATUS.md) · [My fork](https://github.com/heechan9/AdversarialAI_Security) · [Local testing and independent reproduction (Korean)](docs/PROJECT_NOTES.md#adversarial-ai-security)
 
+### 04 · [MelSpace](https://github.com/heechan9/Melspace) — Exploring spacecraft telemetry
+
+<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — the orbit and telemetry chart illustrate the project concept. The pilot results are linked below." width="100%" /></a>
+
+**Pilot analysis** · Python · NumPy · Statistical process control (SPC) charts
+
+I explored 2,880 training observations from channel A-1 in NASA’s public spacecraft telemetry dataset. The first column was constant across all 1,440 baseline observations. With no variation to estimate control limits, I could not calculate an alert rate for this channel.
+
+I used synthetic data to check how we count observations flagged for review and events detected. Building a detector and evaluating it on held-out telemetry are still pending. [Pilot methods and results (Korean)](https://github.com/heechan9/Melspace/blob/main/research/pilot/README.md)
+
 <details>
 <summary><b>Additional experiments and research plans</b></summary>
 
@@ -117,7 +129,7 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 
 ## Other projects
 
-### 04 · [TriGuard AI](https://github.com/heechan9/triguard-ai) — Integrating and checking public data
+### 05 · [TriGuard AI](https://github.com/heechan9/triguard-ai) — Integrating and checking public data
 
 <a href="https://github.com/heechan9/triguard-ai"><img src="./assets/projects/triguard.svg" alt="TriGuard AI — data quality checks across five public agencies" width="100%" /></a>
 
@@ -126,18 +138,8 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 
 I led a team that combined 12 public datasets from five agencies. Before release, we checked for replaced source files, missing or duplicate rows, and discrepancies in national totals. [Validation record (Korean)](https://github.com/heechan9/triguard-ai/blob/main/docs/LECTURE_APPLICATION.md)
 
-### 05 · [MelSpace](https://github.com/heechan9/Melspace) — Exploring spacecraft telemetry
-
-<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — the orbit and telemetry chart illustrate the project concept. The pilot results are linked below." width="100%" /></a>
-
-**Pilot analysis** · Python · NumPy · Statistical process control (SPC) charts
-
-I explored training data from channel A-1 in NASA’s public spacecraft telemetry dataset. Building a detector and evaluating it on the test data are the next steps.
-
 <details>
-<summary>Data quality checks and limits of the pilot study</summary>
-
-**MelSpace** · The first column was constant during the baseline period, so the existing control chart could not estimate an alert rate. We used synthetic examples to verify counts of records reviewed and events detected. [Pilot analysis (Korean)](https://github.com/heechan9/Melspace/blob/main/research/pilot/README.md)
+<summary>Data quality checks and limitations</summary>
 
 **TriGuard AI** · I defined project goals and validation requirements and reviewed the results. We have yet to compare the risk scores with observed outcomes. [Contributions (Korean)](https://github.com/heechan9/triguard-ai/blob/main/CONTRIBUTIONS.md) · [Checking reported figures against source data (Korean)](docs/PROJECT_NOTES.md#triguard-ai)
 
