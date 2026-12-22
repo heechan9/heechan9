@@ -4,6 +4,13 @@
 
 # Heechan Choi
 
+I’m an electronics engineering graduate focused on semiconductor quality, yield, and smart manufacturing.
+
+If engineers can review only 40 of 392 production records, which should they check first?<br>
+In a test on public UCI SECOM data, **[FabGuard AI](https://github.com/heechan9/fabguard-ai)** ranked **5 of 24 failures** in the top 40. Random selection would find **2.45 on average**.
+
+**[Try the English demo](https://fabguard-ai.vercel.app/?lang=en#summary)** · [Results and limitations](https://github.com/heechan9/fabguard-ai/blob/main/results/v1/RESULTS_SUMMARY.md) · [My role](https://github.com/heechan9/fabguard-ai/blob/main/docs/governance/AI_USAGE.md)
+
 ### 반도체·스마트제조에서 데이터로 무엇을 먼저 점검할지 정하고, 그 판단의 근거와 한계를 검증합니다
 
 한국공학대학교 전자공학부 임베디드시스템공학을 전공하고 스마트팩토리를 부전공으로 졸업했습니다.<br>
@@ -129,6 +136,8 @@ PC에서 공식 자료를 수집하는 과정에서는 인증 실패 응답도 �
 
 ## 경험과 기반 | Experience
 
+I majored in embedded systems and minored in Smart Factory. In 2026, I also compared ship refueling policies in simulation, tested how image classifiers respond to changes in ship images, and checked the sources cited by legal AI tools.
+
 | 영역 | 경험 |
 |---|---|
 | 학력 | 한국공학대학교 전자공학부 임베디드시스템공학 전공 · 스마트팩토리 부전공 졸업 |
@@ -166,7 +175,3 @@ PC에서 공식 자료를 수집하는 과정에서는 인증 실패 응답도 �
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
----
-
-*Electronics engineering graduate (embedded systems; minor in smart factory) aiming at semiconductor process, quality and yield engineering and smart manufacturing. In 2026, I worked on risk ranking with public semiconductor production data, policy comparison in a maritime fuel-purchasing simulation, robustness testing of ship-image classifiers, and evidence verification for legal AI.*
