@@ -157,6 +157,7 @@ My training at Hanyang University ERICA covered thin-film transistor (TFT) fabri
 - 🇺🇸 **Michigan State University** — VIPP Summer Program, Hands-on Blockchain (online) · Aug 2021
 - 🇳🇿 **Massey University** — Global Challenge Programme (online) · Feb 2022
 - 🇻🇳 **G-STAR × Hanoi** — Korea–Vietnam student team project · Nov 2023–Feb 2024
+- 🇺🇸 **Scite (Research Solutions)** — Winter AI Bootcamp for Researchers · Completed online, Dec 2026 · [Certificate](https://heechan-choi-research.hc24734503.chatgpt.site/en/#evidence-scite-winter)
 - 🇦🇺 **ILSC Melbourne** — General English Program · Planned for March 2027
 
 ### Internships

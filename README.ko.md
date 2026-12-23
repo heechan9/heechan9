@@ -157,6 +157,7 @@ NASA 공개 우주선 텔레메트리 A-1 채널의 학습 데이터 2,880건을
 - 🇺🇸 **Michigan State University** — VIPP 여름 과정, Hands-on Blockchain(온라인) · 2021년 8월
 - 🇳🇿 **Massey University** — Global Challenge Programme(온라인) · 2022년 2월
 - 🇻🇳 **G-STAR × Hanoi** — 한·베 대학생 국제협력 프로젝트 · 2023년 11월~2024년 2월
+- 🇺🇸 **Scite (Research Solutions)** — Winter AI Bootcamp for Researchers · 2026년 12월 온라인 수료 · [수료증](https://heechan-choi-research.hc24734503.chatgpt.site/#evidence-scite-winter)
 - 🇦🇺 **ILSC Melbourne** — 일반 영어 과정 · 2027년 3월 수강 예정
 
 ### 인턴십
