@@ -151,6 +151,14 @@ I led a team that combined 12 public datasets from five agencies. Before release
 
 My training at Hanyang University ERICA covered thin-film transistor (TFT) fabrication and electrical characterization. At Tech University of Korea, I also measured package warpage and performed X-ray inspections.
 
+### International experience
+
+- 🇪🇸 **EBIR Bathroom Lighting** — Remote R&D internship from South Korea · Jul–Aug 2021
+- 🇺🇸 **Michigan State University** — VIPP Summer Program, Hands-on Blockchain (online) · Aug 2021
+- 🇳🇿 **Massey University** — Global Challenge Programme (online) · Feb 2022
+- 🇻🇳 **G-STAR × Hanoi** — Korea–Vietnam student team project · Nov 2023–Feb 2024
+- 🇦🇺 **ILSC Melbourne** — General English Program · Planned for March 2027
+
 ### Internships
 
 - **DAYOU A-TECH · Advanced Research Team** — Oct–Dec 2024. I helped the R&D team prepare technical documentation, manage benchmarking samples, and coordinate exhibitions and seminars.
