@@ -29,7 +29,7 @@ In a time-ordered evaluation on UCI SECOM, the top 40 records ranked by [FabGuar
 | [FabGuard AI](https://github.com/heechan9/fabguard-ai/blob/main/docs/MELBOURNE_COLLABORATION.md) | I defined the inspection problem and compared model rankings with random selection at the same inspection capacity. |
 | [Bunkering AI](https://github.com/heechan9/bunkering-ai/blob/main/README.en.md) | I led the team and defined a safety stock rule to benchmark refueling policies across 100 simulated voyages. |
 | [PaulGuard](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md) | I tested two classifiers on 781 ship images and compared the effects of image filters on Windows. |
-| [MelSpace](https://github.com/heechan9/Melspace) | I tested how alert grouping and review order affect which anomalies people can find in NASA spacecraft data. |
+| [MelSpace](https://github.com/heechan9/Melspace) · [Live demo](https://melspace.vercel.app/?lang=en) | I tested how alert grouping and review order affect which anomalies people can find in NASA spacecraft data. |
 
 ## Languages and tools
 
@@ -109,6 +109,8 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 ### 04 · [MelSpace](https://github.com/heechan9/Melspace) — Exploring spacecraft telemetry
 
 <a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — the orbit and telemetry chart illustrate the project concept. The review results are linked below." width="100%" /></a>
+
+**[Try the MelSpace demo in English](https://melspace.vercel.app/?lang=en)** · [한국어 데모](https://melspace.vercel.app/?lang=ko)
 
 **Spacecraft alert review** · Python · NumPy · Statistical process control · Interactive replay
 
