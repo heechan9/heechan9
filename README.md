@@ -112,9 +112,9 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 
 **Spacecraft alert review** · Python · NumPy · Statistical process control · Interactive replay
 
-Which alerts should you review first? I compared three ways to prioritize alerts across 50 channels in NASA’s public SMAP and MSL records. With 99 alerts per strategy, reviewing the longest alerts first covered 17 of 67 labeled events. Rotating through channels covered 22. Adding moving-average alarms to that rotation covered 26, gaining six events and missing two that the rotation alone had covered.
+Which alerts should you review first? I compared three ways to prioritize alerts across 50 channels in NASA’s public SMAP and MSL records. With 99 alerts per strategy, reviewing the longest alerts first covered 17 of 67 labeled events. Rotating through channels covered 22. Adding moving-average alarms to that rotation covered 26, gaining six events and missing two that the rotation alone had covered. Three of the six gains came from one channel (F-7).
 
-The ranking changed under a simulated time limit of 22,025 seconds. Rotation alone covered 22 events in 103 reviews, while the combined strategy covered 15 in 32 reviews. These are retrospective comparisons on preprocessed data. The time costs are assumptions, and the source scaling uses test-set extremes.
+The ranking changed under a simulated time limit of 22,025 seconds. Rotation alone covered 22 events in 103 reviews, while the combined strategy covered 15 in 32 reviews. Each review cost 30 seconds plus one second per active sample. Each queue stopped before the first alert that exceeded the remaining budget. These are retrospective comparisons on preprocessed data. The time costs are assumptions, and the source scaling uses test-set extremes.
 
 [Methods and limitations (Korean)](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/research/replay/README.md) · [99-alert results](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/results/channels/fusion.json) · [Time simulation](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/results/channels/time_budget.json)
 
