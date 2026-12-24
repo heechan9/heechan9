@@ -29,7 +29,7 @@ In a time-ordered evaluation on UCI SECOM, the top 40 records ranked by [FabGuar
 | [FabGuard AI](https://github.com/heechan9/fabguard-ai/blob/main/docs/MELBOURNE_COLLABORATION.md) | I defined the inspection problem and compared model rankings with random selection at the same inspection capacity. |
 | [Bunkering AI](https://github.com/heechan9/bunkering-ai/blob/main/README.en.md) | I led the team and defined a safety stock rule to benchmark refueling policies across 100 simulated voyages. |
 | [PaulGuard](https://github.com/heechan9/AdversarialAI_Security/blob/main/README.en.md) | I tested two classifiers on 781 ship images and compared the effects of image filters on Windows. |
-| [MelSpace](https://github.com/heechan9/Melspace) | I examined whether a control chart could flag changes in NASA telemetry and checked the evaluation logic on synthetic data. |
+| [MelSpace](https://github.com/heechan9/Melspace) | I tested how alert grouping and review order affect which anomalies people can find in NASA spacecraft data. |
 
 ## Languages and tools
 
@@ -108,13 +108,15 @@ I evaluated two models on 781 ship images using a Windows PC and compared prepro
 
 ### 04 · [MelSpace](https://github.com/heechan9/Melspace) — Exploring spacecraft telemetry
 
-<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — the orbit and telemetry chart illustrate the project concept. The pilot results are linked below." width="100%" /></a>
+<a href="https://github.com/heechan9/Melspace"><img src="./assets/projects/melspace.svg" alt="MelSpace — the orbit and telemetry chart illustrate the project concept. The review results are linked below." width="100%" /></a>
 
-**Pilot analysis** · Python · NumPy · Statistical process control (SPC) charts
+**Spacecraft alert review** · Python · NumPy · Statistical process control · Interactive replay
 
-I explored 2,880 training observations from channel A-1 in NASA’s public spacecraft telemetry dataset. The first column was constant across all 1,440 baseline observations. With no variation to estimate control limits, I could not calculate an alert rate for this channel.
+Which alerts should you review first? I compared three ways to prioritize alerts across 50 channels in NASA’s public SMAP and MSL records. With 99 alerts per strategy, reviewing the longest alerts first covered 17 of 67 labeled events. Rotating through channels covered 22. Adding moving-average alarms to that rotation covered 26, gaining six events and missing two that the rotation alone had covered. Three of the six gains came from one channel (F-7).
 
-I used synthetic data to check how we count observations flagged for review and events detected. Building a detector and evaluating it on held-out telemetry are still pending. [Pilot methods and results (Korean)](https://github.com/heechan9/Melspace/blob/main/research/pilot/README.md)
+The ranking changed under a simulated time limit of 22,025 seconds. Rotation alone covered 22 events in 103 reviews, while the combined strategy covered 15 in 32 reviews. Each review cost 30 seconds plus one second per active sample. Each queue stopped before the first alert that exceeded the remaining budget. These are retrospective comparisons on preprocessed data. The time costs are assumptions, and the source scaling uses test-set extremes.
+
+[Methods and limitations (Korean)](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/research/replay/README.md) · [99-alert results](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/results/channels/fusion.json) · [Time simulation](https://github.com/heechan9/Melspace/blob/d1bce509caefeaf9b2f5b7a39e7b6409c0f88b4d/results/channels/time_budget.json)
 
 <details>
 <summary><b>Additional experiments and research plans</b></summary>
